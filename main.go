@@ -76,8 +76,8 @@ func main() {
 	argHelpPtr = flag.Bool("help", false, "Shows this help message")
 	argConfFilePtr = flag.String("config", "", "Config file to be loaded on the start of the program (can be json, toml or yaml)")
 	argForcePtr = flag.Bool("force", false, "Forces certificate generation, even when certificates already exist (only usable in gen-ca and renew-certs)")
-	iferr
-
+	stuff := 2
+	println(stuff)
 	if len(os.Args) < 2 {
 		cliUsage()
 		os.Exit(1)
